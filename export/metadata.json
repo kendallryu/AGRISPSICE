@@ -1,0 +1,13 @@
+{
+  "model_arch": "mobilenet_v2",
+  "img_size": 224,
+  "classes": [
+    "clean_large",
+    "clean_medium",
+    "clean_small"
+  ],
+  "num_classes": 3,
+  "epochs": 25,
+  "batch_size": 32,
+  "tflite_path": "garlic_size_quality_int8.tflite"
+}
